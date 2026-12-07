@@ -1,0 +1,50 @@
+h1{
+    border:1px solid red
+}
+
+#heading-id{
+    background-color: aqua;
+}
+
+.this-class-heading {
+    background-color: blue;
+}
+/* 
+* {
+    margin:0;
+    padding:0;
+    font-family:Cambria,Cambria, Cochin, Georgia, Times, 'Times New Roman', serif,Georgia, 'Times New Roman', Times, serif,times,"times new roman",serif
+}
+h1{
+    border:1px solid red
+}
+
+#heading-id{
+    background-color: aqua;
+}
+
+.this-class-heading {
+    background-color: blue;
+}
+p,button,Span,Ul,Li{
+    border:5px solid yellow;
+} */ 
+ #pseudo-container button{
+    border: 1px solid red;
+    background-color: red;
+ }
+
+ #pseudo-container botton:haver{
+    background-color: green;
+ }
+ #pseudo-container > p:haver{
+    background-color: green;
+ }
+ #pseudo-container > a{
+    border: 5px solid red;
+ }
+ #pseudo-container > a:active{
+    background:green;
+ }
+
+
